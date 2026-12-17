@@ -86,7 +86,7 @@ Run the scripts from the project root, in order.
 
 ## Result & Visualization
 
-**Exam scores** average **67.2** and are tightly clustered (most students score between 65 and 69).
+**Exam scores** average **67.2** and are tightly clustered (the middle half of students score between 65 and 69).
 
 ![Score distribution](images/01_score_distribution.png)
 
@@ -148,7 +148,7 @@ All query outputs are in [`results/sql_results.md`](results/sql_results.md).
 - Try **gradient boosting (XGBoost / LightGBM)** and tune hyperparameters, with cross-validation rather than a single split.
 - Add a **classification view** (pass / at-risk / high-achiever) so schools can identify students who need support early.
 - Explain predictions with **SHAP values** for individual students.
-- Validate on a **second, real-world dataset**, since this one is unusually clean and the findings should be tested elsewhere.
+- Validate on a **second, real-world dataset**, since the findings should be tested on other data before drawing wider conclusions.
 - Package the pipeline as a notebook or script with command-line options and unit tests.
 
 ## Author
