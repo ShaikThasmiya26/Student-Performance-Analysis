@@ -1,0 +1,10 @@
+{
+  "Linear Regression": {
+    "R2": 0.77,
+    "MAE": 0.45
+  },
+  "Random Forest": {
+    "R2": 0.669,
+    "MAE": 1.08
+  }
+}
